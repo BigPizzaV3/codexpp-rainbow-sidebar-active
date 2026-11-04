@@ -1,0 +1,16 @@
+{
+  "id": "rainbow-sidebar-active",
+  "name": "运行中会话标题彩虹流光",
+  "version": "0.1.0",
+  "description": "当左侧目录里的会话正在运行时，让会话标题显示彩虹渐变并持续流动；会话结束后自动恢复。",
+  "engines": {
+    "codexpp": 1
+  },
+  "renderer": [
+    "renderer.js"
+  ],
+  "permissions": {
+    "routes": []
+  },
+  "repository": "BigPizzaV3/codexpp-rainbow-sidebar-active"
+}
